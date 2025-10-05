@@ -1,0 +1,36 @@
+body {
+    background-color: brown;
+
+
+
+}.container-sm {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  background-color: rgba(139, 7, 34, 1);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 50px;
+ 
+}
+
+.timer {
+  display: flex;
+  gap: 80px; /* boxon ke beech distance */
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.time-box {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+.time-box span {
+  display: block;
+  font-size: 28px;
+  color: darkblue;
+}
